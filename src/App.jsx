@@ -36,6 +36,7 @@ function App() {
       {/* banner section */}
       <section>
         <div className='container-fluid'>
+          {/* MENU BAR */}
           <div className='row'>
             <div className='col-md-2 text-light deep-left'>
               <p><i class="fa-solid fa-grip"></i> Dashboard</p>
@@ -103,6 +104,7 @@ function App() {
                 </div>
                 
               </div>
+              {/* Invoices reports */}
               <div className='row w-100 invoices text-light ms-1 p-2'>
                 <div className='d-flex justify-content-between'>
                   <div>
@@ -182,6 +184,7 @@ function App() {
                 </div>
               </div>
             </div>
+            {/* Analytical AI section */}
             <div className='col-md-3 col-sm-5 col-12 text-light mt-3'>
               <div className="row w-100 p-3">
                 <div className="col activity w-100">
@@ -221,6 +224,7 @@ function App() {
 </div>
                 </div>
               </div>
+              {/* Activity Section */}
               <div className="row w-100 p-3">
                 <div className='col mt-4 activity p-2 w-100'>
                   <div className='d-flex justify-content-between'>
